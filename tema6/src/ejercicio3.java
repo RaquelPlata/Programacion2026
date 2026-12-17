@@ -18,8 +18,6 @@ public class ejercicio3 {
             vector[i] = numReales;
         }
 
-
-
         for (int i = 1; i < vector.length; i++) {
             if (vector[i] > min) {
                 max = vector[i];

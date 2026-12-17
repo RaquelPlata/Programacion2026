@@ -7,6 +7,7 @@ public class ejercicio21 {
 
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
+        int pares = 0;
 
         System.out.print("Introduce el número A: ");
         int a = teclado.nextInt();
@@ -17,8 +18,6 @@ public class ejercicio21 {
         if (b <= a) {
             System.out.println("Error: B debe ser mayor que A.");
         } else {
-            int pares = 0;
-
             for (int i = a; i <= b; i++) {
                 System.out.print(i + " ");
                 if (i % 2 == 0) {

@@ -9,6 +9,7 @@ public class ejercicio14 {
 
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
+        int billetes;
 
         System.out.print("Introduce una cantidad en euros (múltiplo de 5): ");
         int cantidad = teclado.nextInt();
@@ -16,7 +17,6 @@ public class ejercicio14 {
         if (cantidad <= 0 || cantidad % 5 != 0) {
             System.out.println("La cantidad debe ser mayor que 0 y múltiplo de 5.");
         } else {
-            int billetes;
 
             billetes = cantidad / 500;
             if (billetes > 0) {
